@@ -13,8 +13,8 @@ android {
         // Fire OS 7 is based on Android 9 (API 28). Keeping targetSdk at 28
         // avoids background-activity-start restrictions introduced later.
         targetSdk = 28
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.1.1"
     }
 
     buildTypes {

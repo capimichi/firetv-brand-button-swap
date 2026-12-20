@@ -20,6 +20,7 @@
 
         <activity
             android:name=".ui.MainActivity"
+            android:banner="@drawable/tv_banner"
             android:exported="true"
             android:launchMode="singleTop">
             <intent-filter>

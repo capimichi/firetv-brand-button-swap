@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Brand Button Swap</string>
+    <string name="app_subtitle">Press a branded remote button and open the app you actually want. The original app is closed right after it starts.</string>
+
+    <string name="accessibility_service_label">Brand Button Swap</string>
+    <string name="accessibility_description">Detects when a branded remote button opens Netflix, Prime Video, Disney+ or Amazon Music and opens your chosen replacement app instead.</string>
+
+    <string name="enabled">Enabled</string>
+    <string name="choose_app">Choose app</string>
+    <string name="change_app">Change app</string>
+    <string name="none_option">— None (keep the original app)</string>
+    <string name="choose_for">App for %1$s</string>
+    <string name="no_app_selected">No replacement selected</string>
+    <string name="opens">Opens %1$s</string>
+
+    <string name="accessibility_on">Accessibility service: ACTIVE</string>
+    <string name="accessibility_off">Accessibility service: NOT ACTIVE — see Setup help</string>
+    <string name="btn_refresh">Refresh status</string>
+    <string name="btn_help">Setup help</string>
+
+    <string name="help_title">Enable the service</string>
+    <string name="help_message">1. The service must be enabled once.\n\n2. On many Fire TV builds the Accessibility screen is hidden. From a computer on the same network run:\n\nadb shell settings put secure enabled_accessibility_services dev.capimichi.firetvbuttonswap/dev.capimichi.firetvbuttonswap.service.SwapAccessibilityService\nadb shell settings put secure accessibility_enabled 1\n\nIf other accessibility services are already enabled, append this one with a colon instead of replacing the value.\n\n3. Come back here and press "Refresh status".</string>
+
+    <string name="footer">Works without root. The original app may flash on screen for a moment before it is replaced. Disable a row to keep the original behaviour.</string>
+</resources>

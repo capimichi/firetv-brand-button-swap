@@ -31,6 +31,11 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
+
+    lint {
+        // Not distributed through Google Play; targetSdk 28 is deliberate.
+        disable += "ExpiredTargetSdkVersion"
+    }
 }
 
 dependencies {
